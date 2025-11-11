@@ -1,0 +1,40 @@
+.container{
+    background-color: aquamarine;
+    height: auto;
+    width: auto;
+}
+.list{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aquamarine;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.name{
+    background-color: aquamarine;
+    margin-top: 250px;
+    margin-left: 100px;
+}
+.button{
+    margin-left: 200px;
+
+}
+.para{
+     background-color: aquamarine;
+    margin-left: 50px;
+
+}
+button:hover{
+    background-color:rgb(220, 179, 179);
+    color:rgb(204, 74, 4);
+}
+img{
+    height: 300px;
+     width: 250px; 
+    margin-left: 500px;
+    margin-top:260px ;
+    border-radius: 75%;
+}
+body{
+   background-color:blanchedalmond; 
+}
